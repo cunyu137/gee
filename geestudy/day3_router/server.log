@@ -1,0 +1,8 @@
+Adding route: GET / with key: GET-/
+Route added successfully, total handlers: 1
+Adding route: GET /hello with key: GET-/hello
+Route added successfully, total handlers: 2
+Adding route: GET /hello/:name with key: GET-/hello/:name
+Route added successfully, total handlers: 3
+Adding route: GET /assets/*filepath with key: GET-/assets/*filepath
+Route added successfully, total handlers: 4
